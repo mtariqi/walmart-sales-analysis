@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : walmart-sales-analysis
+# File        : install_dependencies.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a simple installation script
 #!/usr/bin/env python3
 """

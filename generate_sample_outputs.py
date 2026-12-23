@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : walmart-sales-analysis
+# File        : generate_sample_outputs.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a script that demonstrates generating models and visualizations
 """
 Script to generate sample ML models and visualizations for demonstration.
