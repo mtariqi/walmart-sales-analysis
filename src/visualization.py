@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : walmart-sales-analysis
+# File        : src/visualization.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Visualization utilities for Walmart sales analysis.
 """

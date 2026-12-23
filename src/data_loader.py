@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : walmart-sales-analysis
+# File        : src/data_loader.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Data loading utilities for Walmart sales data.
 """
